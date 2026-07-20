@@ -135,6 +135,29 @@ DateTime
 TimeSpan
 
 
+dotnet CLI tool commands:
+
+create a new app:
+------------------------
+>dotnet new <template> --name <project-name> [-f/--framework net8/9/10]
+
+example:
+>dotnet new console --name helloworld -f net10
+>dotnet new classlib --name mylib -f net10
+
+add reference to another project from one project:
+------------------------------------------------------
+adding project reference
+
+>dotnet add reference <project path>
+
+build:
+---------------
+project-dir>dotnet build
+
+run
+-----------------------
+project-dir>dotnet run
 
 	
 
