@@ -1,0 +1,15 @@
+Menu
+-----------
+1. add
+2. sub
+3. multi
+4. divide
+
+enter choice[1/2/3/4]: ...
+
+enter first value: 12
+enter second value: 13
+
+result of Add operation is: 25
+
+want to continue?[y/Y/n/N]:...

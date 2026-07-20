@@ -1,0 +1,146 @@
+https://github.com/joydip-git/hitachi-.NET-20thjuly2026.git
+
+History of .NET Framework and .NET Core:
+-----------------------------------------
+.NET legacy Framework [2002 - 2019] - 4.8
+
+Version history:
+---------------------
+
+year	CLR	framework
+------------------------------
+2002 	1.0	1.0
+2003 	1.0	1.1
+2005 	2.0	2.0
+2007 	2.0	3.0
+2008 	2.0	3.5
+2010 	4.0	4.0
+.....
+2019 	4.0	4.8
+
+
+Components:
+---------------------
+a. library - BCL/FCL
+b. runtime - common language runtime (CLR)
+c. asp.net (active server pages)
+d. ado.net (activex data object) and EF
+
+output file or assembly:
+-----------------------
+executable - .exe [source code is compiled into an assembly with an extension .exe]
+library - .dll [source code is compiled into an assembly with an extension .dll]
+
+ILDASM tool: 
+------------------------------------------------------------
+Intermediate Language DisAssembler  -> a tool to view the assembly content.
+available in .NET legacy framework in the following path:
+C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools
+
+.NET Core
+-----------------
+2016...2019
+.NET Core - 1.0 -> first version
+.NET Core - 3.1 -> last version with brand .NET Core
+
+new framework (.NET Core re-branded)
+-------------------------------------
+.NET 5...10 (latest)
+
+Components:
+--------------------
+a. library (Core Library)
+b. runtime 
+	- core runtime: .NET runtime (only console app - cross platform)
+	- desktop: desktop runtime (all desktop apps for Windows only)
+	- web: asp.net core runtime (all web apps - crosss platform)
+c. asp.net core 
+d. ado.net and EF Core
+
+output file or assembly:
+--------------------------------
+executable - .dll (actual IL code) + .exe (this is host app which will host the executable app in any machine. replaces the need of explicit O/S specific host app)
+
+library - .dll (Actual IL code) - No host for this as there will be no Main method here. Hence nothing to host 
+
+advantages of .NET Core
+--------------------------
+1. cross-platform
+2. open source
+3. extensible
+4. portable
+5. modular
+6. lightweight apps and hence faster
+
+.NET app execution lifecycle
+-----------------------------------
+A. compilation
+-----------------
+1. source code is converted to IL code using a compiler (language specific)
+	- in legacy .NET Framework for C# -> CSharp compiler (csc) and for VB.NET VB Compiler (vbc)
+	- in .NET (core) for both C# and VB -> Roslyn (Same compiler)
+
+2. the IL code will be part of an assembly file
+
+B. running:
+--------------
+3. the O/S will start a process for executable app
+4. the CLR (.NET runtime) will be loaded into that process
+5. an App Domain will be created inside the process
+6. in the AppDomain the executable assembly (and if it refers any library even that too) will be loaded
+7. IL code will be converted into machine language code using the JIT (Just-in-Time) runtime compiler
+8. execution will start from Main method
+
+Note: in .NET application ONLY one file in an executable app should have Main method
+
+Namespace: 
+---------------
+a logical way to group as well as segregate types
+by default the name of the app is used as namespace when you create an app using VS/VS Code
+you can change the name
+
+C#:
+-----------------------
+OOP
+type safe
+...
+
+basics of C#:
+--------------------
+data types
+operators
+control flow statement
+array
+
+data types:
+------------------
+		value type		reference type
+---------------------------------------------------------------
+built-in		user-def	built-in user-def
+byte			struct		Object		class
+sbyte			Enum		....									interface
+						delegate
+						event
+short
+ushort
+int
+unint
+long
+ulong
+
+char
+bool
+
+DateTime
+TimeSpan
+
+
+
+	
+
+
+
+
+
+
+

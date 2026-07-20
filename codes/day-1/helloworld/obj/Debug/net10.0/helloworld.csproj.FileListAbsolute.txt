@@ -1,0 +1,15 @@
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\helloworld\bin\Debug\net10.0\helloworld.exe
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\helloworld\bin\Debug\net10.0\helloworld.deps.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\helloworld\bin\Debug\net10.0\helloworld.runtimeconfig.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\helloworld\bin\Debug\net10.0\helloworld.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\helloworld\bin\Debug\net10.0\helloworld.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\helloworld\obj\Debug\net10.0\helloworld.GeneratedMSBuildEditorConfig.editorconfig
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\helloworld\obj\Debug\net10.0\helloworld.AssemblyInfoInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\helloworld\obj\Debug\net10.0\helloworld.AssemblyInfo.cs
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\helloworld\obj\Debug\net10.0\helloworld.csproj.CoreCompileInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\helloworld\obj\Debug\net10.0\helloworld.sourcelink.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\helloworld\obj\Debug\net10.0\helloworld.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\helloworld\obj\Debug\net10.0\refint\helloworld.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\helloworld\obj\Debug\net10.0\helloworld.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\helloworld\obj\Debug\net10.0\helloworld.genruntimeconfig.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\helloworld\obj\Debug\net10.0\ref\helloworld.dll

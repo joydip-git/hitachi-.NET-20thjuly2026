@@ -1,0 +1,12 @@
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\samplelibrary\bin\Debug\net10.0\samplelibrary.deps.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\samplelibrary\bin\Debug\net10.0\samplelibrary.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\samplelibrary\bin\Debug\net10.0\samplelibrary.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\samplelibrary\obj\Debug\net10.0\samplelibrary.GeneratedMSBuildEditorConfig.editorconfig
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\samplelibrary\obj\Debug\net10.0\samplelibrary.AssemblyInfoInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\samplelibrary\obj\Debug\net10.0\samplelibrary.AssemblyInfo.cs
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\samplelibrary\obj\Debug\net10.0\samplelibrary.csproj.CoreCompileInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\samplelibrary\obj\Debug\net10.0\samplelibrary.sourcelink.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\samplelibrary\obj\Debug\net10.0\samplelibrary.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\samplelibrary\obj\Debug\net10.0\refint\samplelibrary.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\samplelibrary\obj\Debug\net10.0\samplelibrary.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\samplelibrary\obj\Debug\net10.0\ref\samplelibrary.dll
