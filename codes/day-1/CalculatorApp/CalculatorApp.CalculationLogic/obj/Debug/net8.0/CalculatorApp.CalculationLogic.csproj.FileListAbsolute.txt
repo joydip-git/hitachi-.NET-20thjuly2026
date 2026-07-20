@@ -1,0 +1,14 @@
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.CalculationLogic\bin\Debug\net8.0\CalculatorApp.CalculationLogic.deps.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.CalculationLogic\bin\Debug\net8.0\CalculatorApp.CalculationLogic.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.CalculationLogic\bin\Debug\net8.0\CalculatorApp.CalculationLogic.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.CalculationLogic\obj\Debug\net8.0\CalculatorApp.CalculationLogic.GeneratedMSBuildEditorConfig.editorconfig
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.CalculationLogic\obj\Debug\net8.0\CalculatorApp.CalculationLogic.AssemblyInfoInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.CalculationLogic\obj\Debug\net8.0\CalculatorApp.CalculationLogic.AssemblyInfo.cs
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.CalculationLogic\obj\Debug\net8.0\CalculatorApp.CalculationLogic.csproj.CoreCompileInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.CalculationLogic\obj\Debug\net8.0\CalculatorApp.CalculationLogic.sourcelink.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.CalculationLogic\obj\Debug\net8.0\CalculatorApp.CalculationLogic.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.CalculationLogic\obj\Debug\net8.0\refint\CalculatorApp.CalculationLogic.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.CalculationLogic\obj\Debug\net8.0\CalculatorApp.CalculationLogic.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.CalculationLogic\obj\Debug\net8.0\ref\CalculatorApp.CalculationLogic.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.CalculationLogic\bin\Debug\net8.0\CalculatorApp.CalculationLogic.xml
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.CalculationLogic\obj\Debug\net8.0\CalculatorApp.CalculationLogic.xml

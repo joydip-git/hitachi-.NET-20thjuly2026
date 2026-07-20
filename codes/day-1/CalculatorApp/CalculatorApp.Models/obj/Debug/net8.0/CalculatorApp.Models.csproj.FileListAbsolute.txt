@@ -1,0 +1,12 @@
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.Models\bin\Debug\net8.0\CalculatorApp.Models.deps.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.Models\bin\Debug\net8.0\CalculatorApp.Models.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.Models\bin\Debug\net8.0\CalculatorApp.Models.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.Models\obj\Debug\net8.0\CalculatorApp.Models.GeneratedMSBuildEditorConfig.editorconfig
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.Models\obj\Debug\net8.0\CalculatorApp.Models.AssemblyInfoInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.Models\obj\Debug\net8.0\CalculatorApp.Models.AssemblyInfo.cs
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.Models\obj\Debug\net8.0\CalculatorApp.Models.csproj.CoreCompileInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.Models\obj\Debug\net8.0\CalculatorApp.Models.sourcelink.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.Models\obj\Debug\net8.0\CalculatorApp.Models.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.Models\obj\Debug\net8.0\refint\CalculatorApp.Models.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.Models\obj\Debug\net8.0\CalculatorApp.Models.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\CalculatorApp\CalculatorApp.Models\obj\Debug\net8.0\ref\CalculatorApp.Models.dll

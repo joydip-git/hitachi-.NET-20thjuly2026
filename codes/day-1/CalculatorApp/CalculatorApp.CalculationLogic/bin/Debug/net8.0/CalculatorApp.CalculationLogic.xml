@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>CalculatorApp.CalculationLogic</name>
+    </assembly>
+    <members>
+        <member name="T:CalculatorApp.CalculationLogic.Calculation">
+            <summary>
+            class with calculation functionalities
+            </summary>
+        </member>
+        <member name="M:CalculatorApp.CalculationLogic.Calculation.Add(System.Int32,System.Int32)">
+            <summary>
+            method to add two integers
+            </summary>
+            <param name="a">first value</param>
+            <param name="b">second</param>
+            <returns>
+            added value (an integer)
+            </returns>
+        </member>
+        <member name="M:CalculatorApp.CalculationLogic.Calculation.Subtract(System.Int32,System.Int32)">
+            <summary>
+            method to subtract a number from another two integers
+            </summary>
+            <param name="a">first value</param>
+            <param name="b">second</param>
+            <returns>
+            subtracted value (an integer)
+            </returns>
+        </member>
+        <member name="M:CalculatorApp.CalculationLogic.Calculation.Multiply(System.Int32,System.Int32)">
+            <summary>
+            method to multiply a number by another (two integers)
+            </summary>
+            <param name="a">first value</param>
+            <param name="b">second</param>
+            <returns>
+            multiplied value (an integer)
+            </returns>
+        </member>
+        <member name="M:CalculatorApp.CalculationLogic.Calculation.Divide(System.Int32,System.Int32)">
+            <summary>
+            method to divide  number by another (two integers)
+            </summary>
+            <param name="a">first value</param>
+            <param name="b">second</param>
+            <returns>
+            division value (an integer)
+            </returns>
+        </member>
+    </members>
+</doc>

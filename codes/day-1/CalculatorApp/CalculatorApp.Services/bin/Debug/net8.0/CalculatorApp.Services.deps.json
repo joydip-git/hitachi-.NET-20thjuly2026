@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CalculatorApp.Services/1.0.0": {
+        "dependencies": {
+          "CalculatorApp.CalculationLogic": "1.0.0"
+        },
+        "runtime": {
+          "CalculatorApp.Services.dll": {}
+        }
+      },
+      "CalculatorApp.CalculationLogic/1.0.0": {
+        "runtime": {
+          "CalculatorApp.CalculationLogic.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CalculatorApp.Services/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CalculatorApp.CalculationLogic/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-1\\CalculatorApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C4282F3A-258B-4320-A74B-692022F172D6}|CalculatorApp.Models\\CalculatorApp.Models.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-1\\calculatorapp\\calculatorapp.models\\calculationoutput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4282F3A-258B-4320-A74B-692022F172D6}|CalculatorApp.Models\\CalculatorApp.Models.csproj|solutionrelative:calculatorapp.models\\calculationoutput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEB85A46-788F-4E0B-A7DB-B93BACFCC4CF}|CalculatorApp.Services\\CalculatorApp.Services.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-1\\calculatorapp\\calculatorapp.services\\calculationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEB85A46-788F-4E0B-A7DB-B93BACFCC4CF}|CalculatorApp.Services\\CalculatorApp.Services.csproj|solutionrelative:calculatorapp.services\\calculationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1BDB9F-853D-45B2-859B-F7A44FDBDF87}|CalculatorApp.UserInterface\\CalculatorApp.UserInterface.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-1\\calculatorapp\\calculatorapp.userinterface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB1BDB9F-853D-45B2-859B-F7A44FDBDF87}|CalculatorApp.UserInterface\\CalculatorApp.UserInterface.csproj|solutionrelative:calculatorapp.userinterface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CalculationOutput.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-1\\CalculatorApp\\CalculatorApp.Models\\CalculationOutput.cs",
+              "RelativeDocumentMoniker": "CalculatorApp.Models\\CalculationOutput.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-1\\CalculatorApp\\CalculatorApp.Models\\CalculationOutput.cs",
+              "RelativeToolTip": "CalculatorApp.Models\\CalculationOutput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T11:23:54.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CalculationManager.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-1\\CalculatorApp\\CalculatorApp.Services\\CalculationManager.cs",
+              "RelativeDocumentMoniker": "CalculatorApp.Services\\CalculationManager.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-1\\CalculatorApp\\CalculatorApp.Services\\CalculationManager.cs",
+              "RelativeToolTip": "CalculatorApp.Services\\CalculationManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T11:17:59.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-1\\CalculatorApp\\CalculatorApp.UserInterface\\Program.cs",
+              "RelativeDocumentMoniker": "CalculatorApp.UserInterface\\Program.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-1\\CalculatorApp\\CalculatorApp.UserInterface\\Program.cs",
+              "RelativeToolTip": "CalculatorApp.UserInterface\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T10:15:12.341Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

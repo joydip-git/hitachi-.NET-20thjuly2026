@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CalculatorApp.CalculationLogic/CalculatorApp.CalculationLogic.csproj" />
+  <Project Path="CalculatorApp.Models/CalculatorApp.Models.csproj" />
+  <Project Path="CalculatorApp.Services/CalculatorApp.Services.csproj" />
+  <Project Path="CalculatorApp.UserInterface/CalculatorApp.UserInterface.csproj" />
+</Solution>

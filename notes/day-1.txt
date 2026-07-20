@@ -159,6 +159,15 @@ run
 -----------------------
 project-dir>dotnet run
 
+null coalesce operator:
+---------------------------
+??
+
+static import
+record (vs. class)
+nullable type (Nullable<T>)
+pass by value vs pass by ref 
+
 	
 
 
