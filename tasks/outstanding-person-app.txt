@@ -1,0 +1,40 @@
+Outstanding person app:
+
+two types of person:
+--------------------------
+	1. Professor
+		attributes: name and no of books published
+		functionalities:
+		a. a method which finds out whether a professor is outstanding or not
+		logic: a professor is outstanding if the no of books published is more than or equal to 5
+		name: IsOutstanding
+		args: NA
+		return type: bool
+
+		b. a method to return the name and no of books published of professor
+		name: print
+		args: NA
+		return type: string
+
+	2. Student
+		attributes: name and marks obtained
+		functionalities:
+		b. a method which finds out whether a student is outstanding or not
+		logic: a student is outstanding if the marks obtained is more than or equal to 85
+		name: IsOutstanding
+		args: NA
+		return type: bool
+
+		b. a method to return the name and marks of student
+		name: show
+		args: NA
+		return type: string
+
+
+create few objects of both types
+accept values from end user
+save them in an array
+iterate through them and display name and marks/books published of only those people who are outstanding.
+
+
+
