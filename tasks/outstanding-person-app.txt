@@ -34,7 +34,7 @@ two types of person:
 create few objects of both types
 accept values from end user
 save them in an array
-iterate through them and display name and marks/books published of only those people who are outstanding.
+iterate through the array and display name and marks/books published of only those people who are outstanding.
 
 
 

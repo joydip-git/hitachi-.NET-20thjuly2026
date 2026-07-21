@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-2\\OutStandingPersonApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{455C5004-9E9A-4BE6-8187-57F5BEF55194}|OutStandingPersonApp.Entities\\OutStandingPersonApp.Entities.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-2\\outstandingpersonapp\\outstandingpersonapp.entities\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{455C5004-9E9A-4BE6-8187-57F5BEF55194}|OutStandingPersonApp.Entities\\OutStandingPersonApp.Entities.csproj|solutionrelative:outstandingpersonapp.entities\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{455C5004-9E9A-4BE6-8187-57F5BEF55194}|OutStandingPersonApp.Entities\\OutStandingPersonApp.Entities.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-2\\outstandingpersonapp\\outstandingpersonapp.entities\\professor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{455C5004-9E9A-4BE6-8187-57F5BEF55194}|OutStandingPersonApp.Entities\\OutStandingPersonApp.Entities.csproj|solutionrelative:outstandingpersonapp.entities\\professor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Professor.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-2\\OutStandingPersonApp\\OutStandingPersonApp.Entities\\Professor.cs",
+              "RelativeDocumentMoniker": "OutStandingPersonApp.Entities\\Professor.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-2\\OutStandingPersonApp\\OutStandingPersonApp.Entities\\Professor.cs",
+              "RelativeToolTip": "OutStandingPersonApp.Entities\\Professor.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T11:58:16.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Person.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-2\\OutStandingPersonApp\\OutStandingPersonApp.Entities\\Person.cs",
+              "RelativeDocumentMoniker": "OutStandingPersonApp.Entities\\Person.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-2\\OutStandingPersonApp\\OutStandingPersonApp.Entities\\Person.cs",
+              "RelativeToolTip": "OutStandingPersonApp.Entities\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T11:42:38.282Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
