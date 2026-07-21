@@ -1,0 +1,12 @@
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\OOPDemo.Entities\bin\Debug\net8.0\OOPDemo.Entities.deps.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\OOPDemo.Entities\bin\Debug\net8.0\OOPDemo.Entities.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\OOPDemo.Entities\bin\Debug\net8.0\OOPDemo.Entities.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\OOPDemo.Entities\obj\Debug\net8.0\OOPDemo.Entities.GeneratedMSBuildEditorConfig.editorconfig
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\OOPDemo.Entities\obj\Debug\net8.0\OOPDemo.Entities.AssemblyInfoInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\OOPDemo.Entities\obj\Debug\net8.0\OOPDemo.Entities.AssemblyInfo.cs
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\OOPDemo.Entities\obj\Debug\net8.0\OOPDemo.Entities.csproj.CoreCompileInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\OOPDemo.Entities\obj\Debug\net8.0\OOPDemo.Entities.sourcelink.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\OOPDemo.Entities\obj\Debug\net8.0\OOPDemo.Entities.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\OOPDemo.Entities\obj\Debug\net8.0\refint\OOPDemo.Entities.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\OOPDemo.Entities\obj\Debug\net8.0\OOPDemo.Entities.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\OOPDemo.Entities\obj\Debug\net8.0\ref\OOPDemo.Entities.dll

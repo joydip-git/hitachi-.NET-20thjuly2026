@@ -1,0 +1,15 @@
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\InheritanceApp\obj\Debug\net8.0\InheritanceApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\InheritanceApp\obj\Debug\net8.0\InheritanceApp.AssemblyInfoInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\InheritanceApp\obj\Debug\net8.0\InheritanceApp.AssemblyInfo.cs
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\InheritanceApp\obj\Debug\net8.0\InheritanceApp.csproj.CoreCompileInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\InheritanceApp\obj\Debug\net8.0\InheritanceApp.sourcelink.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\InheritanceApp\bin\Debug\net8.0\InheritanceApp.exe
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\InheritanceApp\bin\Debug\net8.0\InheritanceApp.deps.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\InheritanceApp\bin\Debug\net8.0\InheritanceApp.runtimeconfig.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\InheritanceApp\bin\Debug\net8.0\InheritanceApp.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\InheritanceApp\bin\Debug\net8.0\InheritanceApp.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\InheritanceApp\obj\Debug\net8.0\InheritanceApp.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\InheritanceApp\obj\Debug\net8.0\refint\InheritanceApp.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\InheritanceApp\obj\Debug\net8.0\InheritanceApp.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\InheritanceApp\obj\Debug\net8.0\InheritanceApp.genruntimeconfig.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-1\OOPDemo\InheritanceApp\obj\Debug\net8.0\ref\InheritanceApp.dll

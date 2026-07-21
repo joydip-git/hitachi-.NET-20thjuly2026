@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="InheritanceApp/InheritanceApp.csproj" />
+  <Project Path="OOPDemo.Entities/OOPDemo.Entities.csproj" />
+  <Project Path="OOPDemo.UI/OOPDemo.UI.csproj" />
+</Solution>

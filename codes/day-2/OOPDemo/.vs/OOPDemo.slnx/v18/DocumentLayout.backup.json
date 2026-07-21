@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-1\\OOPDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{188E5544-5544-435C-99C4-0BAD0BA3B4C8}|InheritanceApp\\InheritanceApp.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-1\\oopdemo\\inheritanceapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{188E5544-5544-435C-99C4-0BAD0BA3B4C8}|InheritanceApp\\InheritanceApp.csproj|solutionrelative:inheritanceapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{188E5544-5544-435C-99C4-0BAD0BA3B4C8}|InheritanceApp\\InheritanceApp.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-1\\oopdemo\\inheritanceapp\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{188E5544-5544-435C-99C4-0BAD0BA3B4C8}|InheritanceApp\\InheritanceApp.csproj|solutionrelative:inheritanceapp\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{188E5544-5544-435C-99C4-0BAD0BA3B4C8}|InheritanceApp\\InheritanceApp.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-1\\oopdemo\\inheritanceapp\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{188E5544-5544-435C-99C4-0BAD0BA3B4C8}|InheritanceApp\\InheritanceApp.csproj|solutionrelative:inheritanceapp\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{188E5544-5544-435C-99C4-0BAD0BA3B4C8}|InheritanceApp\\InheritanceApp.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-1\\oopdemo\\inheritanceapp\\addition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{188E5544-5544-435C-99C4-0BAD0BA3B4C8}|InheritanceApp\\InheritanceApp.csproj|solutionrelative:inheritanceapp\\addition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Addition.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-1\\OOPDemo\\InheritanceApp\\Addition.cs",
+              "RelativeDocumentMoniker": "InheritanceApp\\Addition.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-1\\OOPDemo\\InheritanceApp\\Addition.cs",
+              "RelativeToolTip": "InheritanceApp\\Addition.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwAoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T08:41:16.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Trainer.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-1\\OOPDemo\\InheritanceApp\\Trainer.cs",
+              "RelativeDocumentMoniker": "InheritanceApp\\Trainer.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-1\\OOPDemo\\InheritanceApp\\Trainer.cs",
+              "RelativeToolTip": "InheritanceApp\\Trainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T07:18:19.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Person.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-1\\OOPDemo\\InheritanceApp\\Person.cs",
+              "RelativeDocumentMoniker": "InheritanceApp\\Person.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-1\\OOPDemo\\InheritanceApp\\Person.cs",
+              "RelativeToolTip": "InheritanceApp\\Person.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwA4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T07:15:58.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-1\\OOPDemo\\InheritanceApp\\Program.cs",
+              "RelativeDocumentMoniker": "InheritanceApp\\Program.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-1\\OOPDemo\\InheritanceApp\\Program.cs",
+              "RelativeToolTip": "InheritanceApp\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowBEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T07:08:30.999Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

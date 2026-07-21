@@ -1,0 +1,29 @@
+Apps:
+	blank solution: Hitachi.DotNet.PayrollApp
+
+	1st app: Hitachi.DotNet.PayrollApp.Models
+	type: library
+
+	two types:
+		developer: 
+		attributes: name, id, basic, da, hra, incentive, total
+		functionality: calculates the total salary and saves the same in "total". 
+		args: NA
+		rt: void
+
+	hr: 
+		attributes: name, id, basic, da, hra, gratuity, total
+		functionality: calculates the total salary and saves the same in "total". 
+		args: NA
+		rt: void
+
+	2nd app: Hitachi.DotNet.PayrollApp.UserInterface/client
+	type: console
+
+	create some instances of those two types
+	accept the values from end user (through console)
+	save every object in an array 
+	iterate through the array and
+	- calculate the total salary
+	- print the total salary along with the name of the employee
+

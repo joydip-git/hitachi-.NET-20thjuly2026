@@ -1,0 +1,42 @@
+class and object
+constructor
+data members
+functionalities
+properties
+
+inheritance
+polymorphism
+abstract class
+interface
+
+
+employee
+empid, empname, empda, emobasic, emphra, total
+
+class access specifiers:
+----------------------------
+internal (Default): accessible within the same assembly (app)
+and public: accessible within the same assembly (app) and from other assembly (app)
+
+class member access specifiers:
+--------------------------------
+private (default): can be accessed only within the class
+public: can be accessed within the class as well as from outside the class (via reference variable or class name)
+
+protected
+internal
+protected internal
+
+
+nullable value type -> Nullable<int> x = null;
+nullable reference type -> Person? p = null;
+null check -> ref-variable?
+null propagator (?.)-> p?.member
+
+hidden/default data members of any C# class:
+-----------------------------------------------
+top -> type object pointer
+
+
+
+
