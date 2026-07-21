@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PayRollApp.Models/PayRollApp.Models.csproj" />
+  <Project Path="PayRollApp.UserInterface/PayRollApp.UserInterface.csproj" />
+</Solution>
