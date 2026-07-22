@@ -1,0 +1,12 @@
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-2\OutStandingPersonApp\OutStandingPersonApp.Entities\obj\Debug\net8.0\OutStandingPersonApp.Entities.GeneratedMSBuildEditorConfig.editorconfig
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-2\OutStandingPersonApp\OutStandingPersonApp.Entities\obj\Debug\net8.0\OutStandingPersonApp.Entities.AssemblyInfoInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-2\OutStandingPersonApp\OutStandingPersonApp.Entities\obj\Debug\net8.0\OutStandingPersonApp.Entities.AssemblyInfo.cs
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-2\OutStandingPersonApp\OutStandingPersonApp.Entities\obj\Debug\net8.0\OutStandingPersonApp.Entities.csproj.CoreCompileInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-2\OutStandingPersonApp\OutStandingPersonApp.Entities\obj\Debug\net8.0\OutStandingPersonApp.Entities.sourcelink.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-2\OutStandingPersonApp\OutStandingPersonApp.Entities\bin\Debug\net8.0\OutStandingPersonApp.Entities.deps.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-2\OutStandingPersonApp\OutStandingPersonApp.Entities\bin\Debug\net8.0\OutStandingPersonApp.Entities.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-2\OutStandingPersonApp\OutStandingPersonApp.Entities\bin\Debug\net8.0\OutStandingPersonApp.Entities.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-2\OutStandingPersonApp\OutStandingPersonApp.Entities\obj\Debug\net8.0\OutStandingPersonApp.Entities.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-2\OutStandingPersonApp\OutStandingPersonApp.Entities\obj\Debug\net8.0\refint\OutStandingPersonApp.Entities.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-2\OutStandingPersonApp\OutStandingPersonApp.Entities\obj\Debug\net8.0\OutStandingPersonApp.Entities.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-2\OutStandingPersonApp\OutStandingPersonApp.Entities\obj\Debug\net8.0\ref\OutStandingPersonApp.Entities.dll

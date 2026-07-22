@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "OutStandingApp.UserInterface/1.0.0": {
+        "dependencies": {
+          "OutStandingPersonApp.Entities": "1.0.0"
+        },
+        "runtime": {
+          "OutStandingApp.UserInterface.dll": {}
+        }
+      },
+      "OutStandingPersonApp.Entities/1.0.0": {
+        "runtime": {
+          "OutStandingPersonApp.Entities.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "OutStandingApp.UserInterface/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "OutStandingPersonApp.Entities/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

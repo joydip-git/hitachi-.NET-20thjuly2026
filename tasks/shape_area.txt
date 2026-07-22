@@ -1,0 +1,7 @@
+calculate area of shapes:
+	circle		=> pi*r*r
+	triangle	=> 0.5*b*h
+	rectangle
+
+	functionality:
+	CalculateArea -> args: NA, RT: double/decimal

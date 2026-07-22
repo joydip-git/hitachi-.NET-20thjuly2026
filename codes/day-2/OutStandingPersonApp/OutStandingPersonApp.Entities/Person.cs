@@ -6,7 +6,7 @@
 
         public Person()
         {
-            
+
         }
         public Person(string name)
         {
@@ -14,5 +14,8 @@
         }
 
         public abstract bool IsOutstanding();
+
+        //public virtual string PrintInfo() => $"Name={Name}";
+        public override string ToString() => $"Name={Name}";
     }
 }

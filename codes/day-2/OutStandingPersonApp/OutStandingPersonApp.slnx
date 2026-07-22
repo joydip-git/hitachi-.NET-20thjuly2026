@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="OutStandingApp.UserInterface/OutStandingApp.UserInterface.csproj" Id="4ed80c05-6d6b-4422-92f3-cb0fcbc02686" />
   <Project Path="OutStandingPersonApp.Entities/OutStandingPersonApp.Entities.csproj" />
 </Solution>

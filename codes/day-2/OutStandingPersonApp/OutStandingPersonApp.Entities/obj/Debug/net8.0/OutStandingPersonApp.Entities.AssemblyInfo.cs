@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OutStandingPersonApp.Entities")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+efd67d552f54fae0c2eba2603d2ee4c7a52ef876")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+83e4ccfe715707c6e90d9020110ad50357ebd4ac")]
 [assembly: System.Reflection.AssemblyProductAttribute("OutStandingPersonApp.Entities")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OutStandingPersonApp.Entities")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
