@@ -1,0 +1,15 @@
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\ShapeAreaApp\ShapeAreaApp\bin\Debug\net8.0\ShapeAreaApp.exe
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\ShapeAreaApp\ShapeAreaApp\bin\Debug\net8.0\ShapeAreaApp.deps.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\ShapeAreaApp\ShapeAreaApp\bin\Debug\net8.0\ShapeAreaApp.runtimeconfig.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\ShapeAreaApp\ShapeAreaApp\bin\Debug\net8.0\ShapeAreaApp.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\ShapeAreaApp\ShapeAreaApp\bin\Debug\net8.0\ShapeAreaApp.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\ShapeAreaApp\ShapeAreaApp\obj\Debug\net8.0\ShapeAreaApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\ShapeAreaApp\ShapeAreaApp\obj\Debug\net8.0\ShapeAreaApp.AssemblyInfoInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\ShapeAreaApp\ShapeAreaApp\obj\Debug\net8.0\ShapeAreaApp.AssemblyInfo.cs
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\ShapeAreaApp\ShapeAreaApp\obj\Debug\net8.0\ShapeAreaApp.csproj.CoreCompileInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\ShapeAreaApp\ShapeAreaApp\obj\Debug\net8.0\ShapeAreaApp.sourcelink.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\ShapeAreaApp\ShapeAreaApp\obj\Debug\net8.0\ShapeAreaApp.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\ShapeAreaApp\ShapeAreaApp\obj\Debug\net8.0\refint\ShapeAreaApp.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\ShapeAreaApp\ShapeAreaApp\obj\Debug\net8.0\ShapeAreaApp.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\ShapeAreaApp\ShapeAreaApp\obj\Debug\net8.0\ShapeAreaApp.genruntimeconfig.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\ShapeAreaApp\ShapeAreaApp\obj\Debug\net8.0\ref\ShapeAreaApp.dll
