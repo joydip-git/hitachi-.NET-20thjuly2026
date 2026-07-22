@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-3\\WordCountFinderApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7E227A0-FACD-4750-89FD-D1C0335202F8}|WordCountFinderApp.Logic\\WordCountFinderApp.Logic.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-3\\wordcountfinderapp\\wordcountfinderapp.logic\\wordcountfinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7E227A0-FACD-4750-89FD-D1C0335202F8}|WordCountFinderApp.Logic\\WordCountFinderApp.Logic.csproj|solutionrelative:wordcountfinderapp.logic\\wordcountfinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECF29FC7-FF0D-453F-A04A-97E37EDDEA01}|WordCountFinderTests\\WordCountFinderTests.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-3\\wordcountfinderapp\\wordcountfindertests\\wordcountfindertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECF29FC7-FF0D-453F-A04A-97E37EDDEA01}|WordCountFinderTests\\WordCountFinderTests.csproj|solutionrelative:wordcountfindertests\\wordcountfindertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WordCountFinderTest.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-3\\WordCountFinderApp\\WordCountFinderTests\\WordCountFinderTest.cs",
+              "RelativeDocumentMoniker": "WordCountFinderTests\\WordCountFinderTest.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-3\\WordCountFinderApp\\WordCountFinderTests\\WordCountFinderTest.cs",
+              "RelativeToolTip": "WordCountFinderTests\\WordCountFinderTest.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAQwCIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T09:25:18.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WordCountFinder.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-3\\WordCountFinderApp\\WordCountFinderApp.Logic\\WordCountFinder.cs",
+              "RelativeDocumentMoniker": "WordCountFinderApp.Logic\\WordCountFinder.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-3\\WordCountFinderApp\\WordCountFinderApp.Logic\\WordCountFinder.cs",
+              "RelativeToolTip": "WordCountFinderApp.Logic\\WordCountFinder.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAACMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T09:23:15.64Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

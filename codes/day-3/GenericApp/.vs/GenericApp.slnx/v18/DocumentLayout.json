@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-3\\GenericApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BBA4C751-E77B-4A27-A99E-E6E7C54ED96D}|GenericApp\\GenericApp.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-3\\genericapp\\genericapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBA4C751-E77B-4A27-A99E-E6E7C54ED96D}|GenericApp\\GenericApp.csproj|solutionrelative:genericapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBA4C751-E77B-4A27-A99E-E6E7C54ED96D}|GenericApp\\GenericApp.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-3\\genericapp\\genericapp\\operation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBA4C751-E77B-4A27-A99E-E6E7C54ED96D}|GenericApp\\GenericApp.csproj|solutionrelative:genericapp\\operation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBA4C751-E77B-4A27-A99E-E6E7C54ED96D}|GenericApp\\GenericApp.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-3\\genericapp\\genericapp\\calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBA4C751-E77B-4A27-A99E-E6E7C54ED96D}|GenericApp\\GenericApp.csproj|solutionrelative:genericapp\\calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBA4C751-E77B-4A27-A99E-E6E7C54ED96D}|GenericApp\\GenericApp.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-3\\genericapp\\genericapp\\ioperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBA4C751-E77B-4A27-A99E-E6E7C54ED96D}|GenericApp\\GenericApp.csproj|solutionrelative:genericapp\\ioperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Operation.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-3\\GenericApp\\GenericApp\\Operation.cs",
+              "RelativeDocumentMoniker": "GenericApp\\Operation.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-3\\GenericApp\\GenericApp\\Operation.cs",
+              "RelativeToolTip": "GenericApp\\Operation.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAACFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T06:33:42.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IOperation.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-3\\GenericApp\\GenericApp\\IOperation.cs",
+              "RelativeDocumentMoniker": "GenericApp\\IOperation.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-3\\GenericApp\\GenericApp\\IOperation.cs",
+              "RelativeToolTip": "GenericApp\\IOperation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T06:32:49.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Calculation.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-3\\GenericApp\\GenericApp\\Calculation.cs",
+              "RelativeDocumentMoniker": "GenericApp\\Calculation.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-3\\GenericApp\\GenericApp\\Calculation.cs",
+              "RelativeToolTip": "GenericApp\\Calculation.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T06:28:40.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-3\\GenericApp\\GenericApp\\Program.cs",
+              "RelativeDocumentMoniker": "GenericApp\\Program.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-3\\GenericApp\\GenericApp\\Program.cs",
+              "RelativeToolTip": "GenericApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T06:28:15.636Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\WordCountFinderApp\WordCountFinderApp.Logic\bin\Debug\net8.0\WordCountFinderApp.Logic.deps.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\WordCountFinderApp\WordCountFinderApp.Logic\bin\Debug\net8.0\WordCountFinderApp.Logic.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\WordCountFinderApp\WordCountFinderApp.Logic\bin\Debug\net8.0\WordCountFinderApp.Logic.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\WordCountFinderApp\WordCountFinderApp.Logic\obj\Debug\net8.0\WordCountFinderApp.Logic.GeneratedMSBuildEditorConfig.editorconfig
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\WordCountFinderApp\WordCountFinderApp.Logic\obj\Debug\net8.0\WordCountFinderApp.Logic.AssemblyInfoInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\WordCountFinderApp\WordCountFinderApp.Logic\obj\Debug\net8.0\WordCountFinderApp.Logic.AssemblyInfo.cs
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\WordCountFinderApp\WordCountFinderApp.Logic\obj\Debug\net8.0\WordCountFinderApp.Logic.csproj.CoreCompileInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\WordCountFinderApp\WordCountFinderApp.Logic\obj\Debug\net8.0\WordCountFinderApp.Logic.sourcelink.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\WordCountFinderApp\WordCountFinderApp.Logic\obj\Debug\net8.0\WordCountFinderApp.Logic.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\WordCountFinderApp\WordCountFinderApp.Logic\obj\Debug\net8.0\refint\WordCountFinderApp.Logic.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\WordCountFinderApp\WordCountFinderApp.Logic\obj\Debug\net8.0\WordCountFinderApp.Logic.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\WordCountFinderApp\WordCountFinderApp.Logic\obj\Debug\net8.0\ref\WordCountFinderApp.Logic.dll

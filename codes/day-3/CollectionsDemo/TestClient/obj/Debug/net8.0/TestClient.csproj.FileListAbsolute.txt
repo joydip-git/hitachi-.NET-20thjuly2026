@@ -1,0 +1,12 @@
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\CollectionsDemo\TestClient\bin\Debug\net8.0\TestClient.deps.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\CollectionsDemo\TestClient\bin\Debug\net8.0\TestClient.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\CollectionsDemo\TestClient\bin\Debug\net8.0\TestClient.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\CollectionsDemo\TestClient\obj\Debug\net8.0\TestClient.GeneratedMSBuildEditorConfig.editorconfig
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\CollectionsDemo\TestClient\obj\Debug\net8.0\TestClient.AssemblyInfoInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\CollectionsDemo\TestClient\obj\Debug\net8.0\TestClient.AssemblyInfo.cs
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\CollectionsDemo\TestClient\obj\Debug\net8.0\TestClient.csproj.CoreCompileInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\CollectionsDemo\TestClient\obj\Debug\net8.0\TestClient.sourcelink.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\CollectionsDemo\TestClient\obj\Debug\net8.0\TestClient.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\CollectionsDemo\TestClient\obj\Debug\net8.0\refint\TestClient.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\CollectionsDemo\TestClient\obj\Debug\net8.0\TestClient.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\CollectionsDemo\TestClient\obj\Debug\net8.0\ref\TestClient.dll
