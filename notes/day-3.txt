@@ -1,0 +1,18 @@
+callback mechanism:
+---------------------------
+Invoke(Add,10,20);
+
+static int Add(int a, int b) => ...
+
+static void Invoke(????, int x, int y)
+{
+	????(x,y);
+}
+
+delegate: it can store reference(s) to a method(s)
+1. declare a delegate which will be used to hold reference of a method
+2. invoke the method by invoking the delegate
+note: if the method accepts some argument pass the same to the delegate which will pass the same to the method while invoking the method
+
+var func = function(){
+}

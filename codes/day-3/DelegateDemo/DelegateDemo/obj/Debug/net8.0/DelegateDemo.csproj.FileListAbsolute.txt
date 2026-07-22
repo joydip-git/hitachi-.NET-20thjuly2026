@@ -1,0 +1,15 @@
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\DelegateDemo\DelegateDemo\bin\Debug\net8.0\DelegateDemo.exe
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\DelegateDemo\DelegateDemo\bin\Debug\net8.0\DelegateDemo.deps.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\DelegateDemo\DelegateDemo\bin\Debug\net8.0\DelegateDemo.runtimeconfig.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\DelegateDemo\DelegateDemo\bin\Debug\net8.0\DelegateDemo.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\DelegateDemo\DelegateDemo\bin\Debug\net8.0\DelegateDemo.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\DelegateDemo\DelegateDemo\obj\Debug\net8.0\DelegateDemo.GeneratedMSBuildEditorConfig.editorconfig
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\DelegateDemo\DelegateDemo\obj\Debug\net8.0\DelegateDemo.AssemblyInfoInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\DelegateDemo\DelegateDemo\obj\Debug\net8.0\DelegateDemo.AssemblyInfo.cs
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\DelegateDemo\DelegateDemo\obj\Debug\net8.0\DelegateDemo.csproj.CoreCompileInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\DelegateDemo\DelegateDemo\obj\Debug\net8.0\DelegateDemo.sourcelink.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\DelegateDemo\DelegateDemo\obj\Debug\net8.0\DelegateDemo.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\DelegateDemo\DelegateDemo\obj\Debug\net8.0\refint\DelegateDemo.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\DelegateDemo\DelegateDemo\obj\Debug\net8.0\DelegateDemo.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\DelegateDemo\DelegateDemo\obj\Debug\net8.0\DelegateDemo.genruntimeconfig.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-3\DelegateDemo\DelegateDemo\obj\Debug\net8.0\ref\DelegateDemo.dll
