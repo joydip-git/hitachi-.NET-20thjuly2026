@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CalculationLibrary/CalculationLibrary.csproj" />
+  <Project Path="ExtensionLibrary/ExtensionLibrary.csproj" />
+  <Project Path="LINQApp/LINQApp.csproj" />
+</Solution>

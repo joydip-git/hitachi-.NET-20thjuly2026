@@ -1,0 +1,12 @@
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.CoreInfastructure\bin\Debug\net8.0\PmsApp.CoreInfastructure.deps.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.CoreInfastructure\bin\Debug\net8.0\PmsApp.CoreInfastructure.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.CoreInfastructure\bin\Debug\net8.0\PmsApp.CoreInfastructure.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.CoreInfastructure\obj\Debug\net8.0\PmsApp.CoreInfastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.CoreInfastructure\obj\Debug\net8.0\PmsApp.CoreInfastructure.AssemblyInfoInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.CoreInfastructure\obj\Debug\net8.0\PmsApp.CoreInfastructure.AssemblyInfo.cs
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.CoreInfastructure\obj\Debug\net8.0\PmsApp.CoreInfastructure.csproj.CoreCompileInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.CoreInfastructure\obj\Debug\net8.0\PmsApp.CoreInfastructure.sourcelink.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.CoreInfastructure\obj\Debug\net8.0\PmsApp.CoreInfastructure.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.CoreInfastructure\obj\Debug\net8.0\refint\PmsApp.CoreInfastructure.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.CoreInfastructure\obj\Debug\net8.0\PmsApp.CoreInfastructure.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.CoreInfastructure\obj\Debug\net8.0\ref\PmsApp.CoreInfastructure.dll

@@ -1,0 +1,16 @@
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\LINQApp\ExtensionLibrary\bin\Debug\net8.0\ExtensionLibrary.deps.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\LINQApp\ExtensionLibrary\bin\Debug\net8.0\ExtensionLibrary.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\LINQApp\ExtensionLibrary\bin\Debug\net8.0\ExtensionLibrary.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\LINQApp\ExtensionLibrary\bin\Debug\net8.0\CalculationLibrary.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\LINQApp\ExtensionLibrary\bin\Debug\net8.0\CalculationLibrary.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\LINQApp\ExtensionLibrary\obj\Debug\net8.0\ExtensionLibrary.csproj.AssemblyReference.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\LINQApp\ExtensionLibrary\obj\Debug\net8.0\ExtensionLibrary.GeneratedMSBuildEditorConfig.editorconfig
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\LINQApp\ExtensionLibrary\obj\Debug\net8.0\ExtensionLibrary.AssemblyInfoInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\LINQApp\ExtensionLibrary\obj\Debug\net8.0\ExtensionLibrary.AssemblyInfo.cs
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\LINQApp\ExtensionLibrary\obj\Debug\net8.0\ExtensionLibrary.csproj.CoreCompileInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\LINQApp\ExtensionLibrary\obj\Debug\net8.0\ExtensionLibrary.sourcelink.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\LINQApp\ExtensionLibrary\obj\Debug\net8.0\Extensio.AC91C986.Up2Date
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\LINQApp\ExtensionLibrary\obj\Debug\net8.0\ExtensionLibrary.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\LINQApp\ExtensionLibrary\obj\Debug\net8.0\refint\ExtensionLibrary.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\LINQApp\ExtensionLibrary\obj\Debug\net8.0\ExtensionLibrary.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\LINQApp\ExtensionLibrary\obj\Debug\net8.0\ref\ExtensionLibrary.dll

@@ -1,0 +1,36 @@
+sentence: DotNet is MS technology. I know DotNet for last 5 years.
+
+DotNet: 2
+I: 1
+is: 1
+
+
+Data Source=JOYDIP-PC\SQLEXPRESS;Integrated Security=True;Persist Security Info=False;Pooling=False;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Command Timeout=0
+
+categories:
+	- categoryid		int pk not null identity(1,1)
+	- categoryname		varchar(50) not null
+products
+	- productid		int PK not null identity(1,1)
+	- productname		varchar(50) not null
+	- description		varchar(max) null
+	- productcode		varchar(10) not null
+	- releasedate		date not null
+	- price			decimal(18,2) not null default(0)
+	- starrating		decimal(2,1) not null default(0)
+	- imageurl		varchar(max) null
+	- categoryid		int fk null
+
+
+EF Core:
+-----------------
+Code first approach: 
+	migration: create entities based on which tables will be generated
+
+Data Source=JOYDIP-PC\SQLEXPRESS;Integrated Security=True;Persist Security Info=False;TrustServerCertificate=False;database=hitachidb
+
+server=.\sqlexpress;database=hitachidb;Integrated Security=True;Trust Server Certificate=True
+
+
+
+
