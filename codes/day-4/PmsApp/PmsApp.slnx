@@ -1,4 +1,7 @@
 <Solution>
+  <Project Path="BuilderPattern/BuilderPattern.csproj" Id="bece282d-5dfd-4541-8146-8db23b1311ac" />
+  <Project Path="ConsoleApp1/ConsoleApp1.csproj" Id="e681080b-6441-4260-bb6f-014afaa1360c" />
+  <Project Path="DIAPP/DIAPP.csproj" Id="19860ed5-25ea-4e3b-98c6-275e97a2b8e7" />
   <Project Path="PmsApp.CoreInfastructure/PmsApp.CoreInfastructure.csproj" />
   <Project Path="PmsApp.DataAccessLayer/PmsApp.DataAccessLayer.csproj" />
   <Project Path="PmsApp.DTOs/PmsApp.DTOs.csproj" />

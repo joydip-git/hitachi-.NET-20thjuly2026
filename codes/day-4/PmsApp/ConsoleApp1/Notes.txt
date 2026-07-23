@@ -1,0 +1,89 @@
+﻿using Microsoft.EntityFrameworkCore.ChangeTracking;
+using PmsApp.Repository.Context;
+using PmsApp.Repository.Entities;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
+
+ConfigurationBuilder configBuilder = new();
+IConfiguration configProvider = configBuilder
+    .SetBasePath(Directory.GetCurrentDirectory())
+    .AddJsonFile("appsettings.json", false, true)
+    .Build();
+
+//Console.WriteLine(configProvider.GetRequiredSection("ConnectionStrings:HitachiDbConStr").Value);
+
+IServiceCollection serviceRegistry = new ServiceCollection();
+
+string? connectionString = configProvider.GetRequiredSection("ConnectionStrings:HitachiDbConStr").Value;
+
+Action<DbContextOptionsBuilder> task = (optionsBuilder) =>
+{
+    optionsBuilder.UseSqlServer(connectionString ?? throw new Exception("con string not found"));
+};
+serviceRegistry.AddDbContext<HitachiDbContext>(task,ServiceLifetime.Singleton);
+
+IServiceProvider container =  serviceRegistry.BuildServiceProvider();
+var db = container.GetRequiredService<HitachiDbContext>();
+
+//string? connectionString = configProvider.GetRequiredSection("ConnectionStrings:HitachiDbConStr").Value;
+//DbContextOptionsBuilder<HitachiDbContext> builder = new();
+//builder.UseSqlServer(connectionString ?? throw new Exception("cons str not found..."));
+//DbContextOptions<HitachiDbContext> options = builder.Options;
+
+
+//var db = new HitachiDbContext(options);
+var categories = db.Categories;
+//AddRecord(db, categories);
+//DeleteRecord(db, categories);
+//EditRecord(db, categories);
+ShowRecords(categories);
+
+db.Dispose();
+
+
+
+static void AddRecord(HitachiDbContext db, DbSet<CategoryEntity> categories)
+{
+    EntityEntry<CategoryEntity> catTracker = categories.Add(new CategoryEntity { CategoryName = "pen" });
+    Console.WriteLine(catTracker.State);
+    int result = db.SaveChanges();
+    Console.WriteLine(result > 0 ? "added" : "failed");
+}
+
+static void ShowRecords(DbSet<CategoryEntity> categories)
+{
+    categories
+        .ToList()
+        .ForEach(c => Console.WriteLine(c.CategoryName));
+}
+
+static void DeleteRecord(HitachiDbContext db, DbSet<CategoryEntity> categories)
+{
+    if (categories.Any(c => c.CategoryId == 104))
+    {
+        CategoryEntity toDelete = categories
+            .Where(c => c.CategoryId == 104)
+            .First();
+
+        categories.Remove(toDelete);
+        int deleted = db.SaveChanges();
+        Console.WriteLine(deleted > 0 ? "deleted" : "failed");
+    }
+}
+
+static void EditRecord(HitachiDbContext db, DbSet<CategoryEntity> categories)
+{
+    if (categories.Any(c => c.CategoryId == 103))
+    {
+        CategoryEntity toUpdate = categories
+               .Where(c => c.CategoryId == 103)
+               .First();
+        toUpdate.CategoryName = "pencil";
+        //categories.Update(toUpdate);
+        int res = db.SaveChanges();
+        Console.WriteLine(res > 0 ? "edited" : "failed");
+    }
+}
+
+//Console.WriteLine(db.Categories.Where(c => c.CategoryId == 100).First().CategoryName);

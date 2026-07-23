@@ -6,11 +6,18 @@ namespace PmsApp.Repository.Context
 {
     public class HitachiDbContext : DbContext
     {
+        public HitachiDbContext(DbContextOptions<HitachiDbContext> options)
+            : base(options)
+        {
+
+        }
         public DbSet<CategoryEntity> Categories { get; set; }
         public DbSet<ProductEntity> Products { get; set; }
+        public DbSet<UserEntity> Users { get; set; }
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
-            optionsBuilder.UseSqlServer("server=.\\sqlexpress;database=hitachidb;Integrated Security=True;Trust Server Certificate=True");
+            //optionsBuilder.UseQueryTrackingBehavior(QueryTrackingBehavior.TrackAll);            
+            //optionsBuilder.UseSqlServer("server=.\\sqlexpress;database=hitachidb;Integrated Security=True;Trust Server Certificate=True");
         }
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
@@ -88,7 +95,7 @@ namespace PmsApp.Repository.Context
             productBuilder
                  .Property<int?>(p => p.CategoryId)
                  .HasColumnName("categoryid")
-                 .HasColumnType("int)")
+                 .HasColumnType("int")
                  .IsRequired(false);
 
             productBuilder

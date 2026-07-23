@@ -25,11 +25,63 @@ products
 EF Core:
 -----------------
 Code first approach: 
-	migration: create entities based on which tables will be generated
+	migration: entities and based on the mapping information at entity level, tables will be generated
 
 Data Source=JOYDIP-PC\SQLEXPRESS;Integrated Security=True;Persist Security Info=False;TrustServerCertificate=False;database=hitachidb
 
 server=.\sqlexpress;database=hitachidb;Integrated Security=True;Trust Server Certificate=True
+
+
+1. configs to read
+2. DI
+3. logging
+4. managing the app
+
+packages:
+1. abstraction: 	
+	Microsoft.Extensions.DependencyInjection.Abstractions
+	Microsoft.Extensions.logging.Abstractions
+	Microsoft.Extensions.Configutaion.Abstractions
+2. implementation:
+	Microsoft.Extensions.DependencyInjection
+	Microsoft.Extensions.Logging
+	Microsoft.Extensions.Configutaion
+
+	Microsoft.Extensions.Configutaion.Json
+
+
+
+interface IProvider
+{
+	string Getdata();
+}
+class StringDataProvider [Dependency Factor]
+{
+	public string GetData(){}
+}
+class Factory
+{
+	public ICollection<IProvider> Instances=[];
+	public static IProvider Create() 
+	{
+		var provider = new StringDataProvider();
+		Instances.Add(provider);
+		return provider;
+	}
+
+}
+class Consumer [Dependent]
+{
+	private IProvider p;
+
+	public Consumer() => p = Factory.Create();
+
+	public void ShowData()
+	{		
+		cw(p.Getdata());
+	}
+}
+
 
 
 

@@ -1,0 +1,15 @@
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\DIAPP\bin\Debug\net8.0\DIAPP.exe
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\DIAPP\bin\Debug\net8.0\DIAPP.deps.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\DIAPP\bin\Debug\net8.0\DIAPP.runtimeconfig.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\DIAPP\bin\Debug\net8.0\DIAPP.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\DIAPP\bin\Debug\net8.0\DIAPP.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\DIAPP\obj\Debug\net8.0\DIAPP.GeneratedMSBuildEditorConfig.editorconfig
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\DIAPP\obj\Debug\net8.0\DIAPP.AssemblyInfoInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\DIAPP\obj\Debug\net8.0\DIAPP.AssemblyInfo.cs
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\DIAPP\obj\Debug\net8.0\DIAPP.csproj.CoreCompileInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\DIAPP\obj\Debug\net8.0\DIAPP.sourcelink.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\DIAPP\obj\Debug\net8.0\DIAPP.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\DIAPP\obj\Debug\net8.0\refint\DIAPP.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\DIAPP\obj\Debug\net8.0\DIAPP.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\DIAPP\obj\Debug\net8.0\DIAPP.genruntimeconfig.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\DIAPP\obj\Debug\net8.0\ref\DIAPP.dll

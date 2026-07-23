@@ -3,16 +3,8 @@
   "WorkspaceRootPath": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-4\\PmsApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B46D3743-656F-4FD7-A25F-3703DBFE6A1B}|PmsApp.Repository\\PmsApp.Repository.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-4\\pmsapp\\pmsapp.repository\\context\\hitachidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B46D3743-656F-4FD7-A25F-3703DBFE6A1B}|PmsApp.Repository\\PmsApp.Repository.csproj|solutionrelative:pmsapp.repository\\context\\hitachidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B46D3743-656F-4FD7-A25F-3703DBFE6A1B}|PmsApp.Repository\\PmsApp.Repository.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-4\\pmsapp\\pmsapp.repository\\entities\\categoryentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B46D3743-656F-4FD7-A25F-3703DBFE6A1B}|PmsApp.Repository\\PmsApp.Repository.csproj|solutionrelative:pmsapp.repository\\entities\\categoryentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B46D3743-656F-4FD7-A25F-3703DBFE6A1B}|PmsApp.Repository\\PmsApp.Repository.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-4\\pmsapp\\pmsapp.repository\\entities\\productentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B46D3743-656F-4FD7-A25F-3703DBFE6A1B}|PmsApp.Repository\\PmsApp.Repository.csproj|solutionrelative:pmsapp.repository\\entities\\productentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E681080B-6441-4260-BB6F-014AFAA1360C}|ConsoleApp1\\ConsoleApp1.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-4\\pmsapp\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E681080B-6441-4260-BB6F-014AFAA1360C}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,45 +14,19 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ProductEntity.cs",
-              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-4\\PmsApp\\PmsApp.Repository\\Entities\\ProductEntity.cs",
-              "RelativeDocumentMoniker": "PmsApp.Repository\\Entities\\ProductEntity.cs",
-              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-4\\PmsApp\\PmsApp.Repository\\Entities\\ProductEntity.cs",
-              "RelativeToolTip": "PmsApp.Repository\\Entities\\ProductEntity.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAowBEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-23T07:18:25.754Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CategoryEntity.cs",
-              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-4\\PmsApp\\PmsApp.Repository\\Entities\\CategoryEntity.cs",
-              "RelativeDocumentMoniker": "PmsApp.Repository\\Entities\\CategoryEntity.cs",
-              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-4\\PmsApp\\PmsApp.Repository\\Entities\\CategoryEntity.cs",
-              "RelativeToolTip": "PmsApp.Repository\\Entities\\CategoryEntity.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAAwBAAAABGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-23T07:00:54.693Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "HitachiDbContext.cs",
-              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-4\\PmsApp\\PmsApp.Repository\\Context\\HitachiDbContext.cs",
-              "RelativeDocumentMoniker": "PmsApp.Repository\\Context\\HitachiDbContext.cs",
-              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-4\\PmsApp\\PmsApp.Repository\\Context\\HitachiDbContext.cs",
-              "RelativeToolTip": "PmsApp.Repository\\Context\\HitachiDbContext.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-4\\PmsApp\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-4\\PmsApp\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "ConsoleApp1\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-23T06:59:10.28Z",
+              "WhenOpened": "2026-07-23T11:31:21.652Z",
               "EditorCaption": ""
             }
           ]

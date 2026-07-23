@@ -1,0 +1,36 @@
+﻿using ConsoleApp1;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
+using PmsApp.Repository.Context;
+
+ConfigurationBuilder builder = new();
+builder
+    .AddInMemoryCollection(new Dictionary<string, string> { ["key1"] = "value1" })
+    .SetBasePath(Directory.GetCurrentDirectory())
+    .AddJsonFile("appsettings.json", false, true);
+
+IConfiguration configProvider = builder.Build();
+Console.WriteLine(configProvider["key1"]);
+//Console.WriteLine(configProvider["ConnectionStrings:HitachiDbConStr"]);
+//Console.WriteLine(configProvider.GetConnectionString("HitachiDbConStr"));
+//Console.WriteLine(configProvider.GetRequiredSection("ConnectionStrings").GetRequiredSection("HitachiDbConStr").Value);
+//HitachiDatabase? dbOptions = configProvider
+//    .GetSection("HitachiDatabase")
+//    .Get<HitachiDatabase>();
+//Console.WriteLine($"{dbOptions?.Server}, {dbOptions?.Database}, {dbOptions?.Security}");
+
+IServiceCollection containerBuilder = new ServiceCollection();
+IServiceProvider container = containerBuilder
+    .AddDbContext<HitachiDbContext>(
+        (DbContextOptionsBuilder dbOptionsBuilder) =>
+        {
+            dbOptionsBuilder.UseSqlServer(configProvider.GetConnectionString("HitachiDbConStr"));
+            //DbContextOptions options = dbOptionsBuilder.Options;
+        }
+    )
+    .BuildServiceProvider();
+
+var db = container.GetRequiredService<HitachiDbContext>();
+db.Categories.ToList().ForEach(c => Console.WriteLine(c.CategoryName));
+db.Dispose();

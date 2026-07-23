@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PmsApp.CoreInfastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1ce612cf034354ab3494cd4774441367691a67d9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b45daf63b903f819a8d6c8bc5106215cbeb8e01c")]
 [assembly: System.Reflection.AssemblyProductAttribute("PmsApp.CoreInfastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PmsApp.CoreInfastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
