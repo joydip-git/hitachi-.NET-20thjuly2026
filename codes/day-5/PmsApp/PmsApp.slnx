@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PmsApp.CoreInfastructure/PmsApp.CoreInfastructure.csproj" />
+  <Project Path="PmsApp.DataAccessLayer/PmsApp.DataAccessLayer.csproj" />
+  <Project Path="PmsApp.DTOs/PmsApp.DTOs.csproj" />
+  <Project Path="PmsApp.Repository/PmsApp.Repository.csproj" />
+</Solution>

@@ -1,0 +1,53 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "PmsApp.DataAccessLayer/1.0.0": {
+        "dependencies": {
+          "PmsApp.CoreInfastructure": "1.0.0",
+          "PmsApp.DTOs": "1.0.0"
+        },
+        "runtime": {
+          "PmsApp.DataAccessLayer.dll": {}
+        }
+      },
+      "PmsApp.CoreInfastructure/1.0.0": {
+        "runtime": {
+          "PmsApp.CoreInfastructure.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "PmsApp.DTOs/1.0.0": {
+        "runtime": {
+          "PmsApp.DTOs.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PmsApp.DataAccessLayer/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PmsApp.CoreInfastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PmsApp.DTOs/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

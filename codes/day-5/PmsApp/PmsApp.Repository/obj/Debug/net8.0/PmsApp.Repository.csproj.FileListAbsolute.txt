@@ -1,0 +1,15 @@
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.Repository\bin\Debug\net8.0\PmsApp.Repository.deps.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.Repository\bin\Debug\net8.0\PmsApp.Repository.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.Repository\bin\Debug\net8.0\PmsApp.Repository.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.Repository\obj\Debug\net8.0\PmsApp.Repository.csproj.AssemblyReference.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.Repository\obj\Debug\net8.0\PmsApp.Repository.GeneratedMSBuildEditorConfig.editorconfig
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.Repository\obj\Debug\net8.0\PmsApp.Repository.AssemblyInfoInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.Repository\obj\Debug\net8.0\PmsApp.Repository.AssemblyInfo.cs
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.Repository\obj\Debug\net8.0\PmsApp.Repository.csproj.CoreCompileInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.Repository\obj\Debug\net8.0\PmsApp.Repository.sourcelink.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.Repository\obj\Debug\net8.0\PmsApp.Repository.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.Repository\obj\Debug\net8.0\refint\PmsApp.Repository.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.Repository\obj\Debug\net8.0\PmsApp.Repository.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.Repository\obj\Debug\net8.0\ref\PmsApp.Repository.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.Repository\bin\Debug\net8.0\PmsApp.Repository.runtimeconfig.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.Repository\obj\Debug\net8.0\PmsApp.Repository.genruntimeconfig.cache

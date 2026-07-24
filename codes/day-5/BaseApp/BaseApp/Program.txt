@@ -1,0 +1,40 @@
+﻿using BaseApp.ExtensionMethods;
+
+WebApplicationBuilder builder = WebApplication.CreateBuilder(args);
+
+//register the required services for middleware and other services/controllers/....
+IServiceCollection services = builder.Services;
+//services.AddAuthorization();
+services.AddLoggers();
+services.AddControllers();
+//services.AddControllersWithViews();
+
+WebApplication host = builder.Build();
+
+//IServiceProvider container = host.Services;
+
+host.MapControllers();
+//host.MapControllerRoute("default",
+//    "{controller}/{action}/{id?}",
+//    new { controller = "Home", action = "Welcome" }
+//    );
+
+//create request pipeline with middlewares
+//host.UseAuthorization();
+host.UseLoggerMiddleware();
+//host.Use(async (context, next) =>
+//{
+//    HttpRequest req = context.Request;
+//    Console.WriteLine($"Request came for this Path: {req.Path} at {DateTime.Now}");
+
+//    await next(context);
+
+//    HttpResponse res = context.Response;
+//    Console.WriteLine($"Response going back at: {DateTime.Now}");
+//});
+
+//endpoint middleware
+//host.MapGet("/", () => "Hello World");
+
+//terminal middleware
+await host.RunAsync();

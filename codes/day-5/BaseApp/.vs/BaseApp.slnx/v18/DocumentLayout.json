@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\BaseApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AF9A9400-024D-4916-8BAF-AF75573F3E8B}|BaseApp\\BaseApp.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-5\\baseapp\\baseapp\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF9A9400-024D-4916-8BAF-AF75573F3E8B}|BaseApp\\BaseApp.csproj|solutionrelative:baseapp\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF9A9400-024D-4916-8BAF-AF75573F3E8B}|BaseApp\\BaseApp.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-5\\baseapp\\baseapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF9A9400-024D-4916-8BAF-AF75573F3E8B}|BaseApp\\BaseApp.csproj|solutionrelative:baseapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF9A9400-024D-4916-8BAF-AF75573F3E8B}|BaseApp\\BaseApp.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-5\\baseapp\\baseapp\\program.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AF9A9400-024D-4916-8BAF-AF75573F3E8B}|BaseApp\\BaseApp.csproj|solutionrelative:baseapp\\program.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF9A9400-024D-4916-8BAF-AF75573F3E8B}|BaseApp\\BaseApp.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-5\\baseapp\\baseapp\\extensionmethods\\builderextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF9A9400-024D-4916-8BAF-AF75573F3E8B}|BaseApp\\BaseApp.csproj|solutionrelative:baseapp\\extensionmethods\\builderextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF9A9400-024D-4916-8BAF-AF75573F3E8B}|BaseApp\\BaseApp.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-5\\baseapp\\baseapp\\milldewares\\loggermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF9A9400-024D-4916-8BAF-AF75573F3E8B}|BaseApp\\BaseApp.csproj|solutionrelative:baseapp\\milldewares\\loggermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF9A9400-024D-4916-8BAF-AF75573F3E8B}|BaseApp\\BaseApp.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-5\\baseapp\\baseapp\\services\\filelogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF9A9400-024D-4916-8BAF-AF75573F3E8B}|BaseApp\\BaseApp.csproj|solutionrelative:baseapp\\services\\filelogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF9A9400-024D-4916-8BAF-AF75573F3E8B}|BaseApp\\BaseApp.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-5\\baseapp\\baseapp\\services\\consolelogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF9A9400-024D-4916-8BAF-AF75573F3E8B}|BaseApp\\BaseApp.csproj|solutionrelative:baseapp\\services\\consolelogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF9A9400-024D-4916-8BAF-AF75573F3E8B}|BaseApp\\BaseApp.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-5\\baseapp\\baseapp\\services\\icustomlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF9A9400-024D-4916-8BAF-AF75573F3E8B}|BaseApp\\BaseApp.csproj|solutionrelative:baseapp\\services\\icustomlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF9A9400-024D-4916-8BAF-AF75573F3E8B}|BaseApp\\BaseApp.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-5\\baseapp\\baseapp\\extensionmethods\\pipelinemiddlewareextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF9A9400-024D-4916-8BAF-AF75573F3E8B}|BaseApp\\BaseApp.csproj|solutionrelative:baseapp\\extensionmethods\\pipelinemiddlewareextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.txt",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\BaseApp\\BaseApp\\Program.txt",
+              "RelativeDocumentMoniker": "BaseApp\\Program.txt",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\BaseApp\\BaseApp\\Program.txt",
+              "RelativeToolTip": "BaseApp\\Program.txt",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwCcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-07-24T06:14:53.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\BaseApp\\BaseApp\\HomeController.cs",
+              "RelativeDocumentMoniker": "BaseApp\\HomeController.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\BaseApp\\BaseApp\\HomeController.cs",
+              "RelativeToolTip": "BaseApp\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T05:48:39.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BuilderExtensions.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\BaseApp\\BaseApp\\ExtensionMethods\\BuilderExtensions.cs",
+              "RelativeDocumentMoniker": "BaseApp\\ExtensionMethods\\BuilderExtensions.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\BaseApp\\BaseApp\\ExtensionMethods\\BuilderExtensions.cs",
+              "RelativeToolTip": "BaseApp\\ExtensionMethods\\BuilderExtensions.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAoAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T05:30:00.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICustomLogger.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\BaseApp\\BaseApp\\Services\\ICustomLogger.cs",
+              "RelativeDocumentMoniker": "BaseApp\\Services\\ICustomLogger.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\BaseApp\\BaseApp\\Services\\ICustomLogger.cs",
+              "RelativeToolTip": "BaseApp\\Services\\ICustomLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T05:19:46.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FileLogger.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\BaseApp\\BaseApp\\Services\\FileLogger.cs",
+              "RelativeDocumentMoniker": "BaseApp\\Services\\FileLogger.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\BaseApp\\BaseApp\\Services\\FileLogger.cs",
+              "RelativeToolTip": "BaseApp\\Services\\FileLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T05:17:09.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ConsoleLogger.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\BaseApp\\BaseApp\\Services\\ConsoleLogger.cs",
+              "RelativeDocumentMoniker": "BaseApp\\Services\\ConsoleLogger.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\BaseApp\\BaseApp\\Services\\ConsoleLogger.cs",
+              "RelativeToolTip": "BaseApp\\Services\\ConsoleLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T05:08:08.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PipelineMiddlewareExtensions.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\BaseApp\\BaseApp\\ExtensionMethods\\PipelineMiddlewareExtensions.cs",
+              "RelativeDocumentMoniker": "BaseApp\\ExtensionMethods\\PipelineMiddlewareExtensions.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\BaseApp\\BaseApp\\ExtensionMethods\\PipelineMiddlewareExtensions.cs",
+              "RelativeToolTip": "BaseApp\\ExtensionMethods\\PipelineMiddlewareExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T04:49:25.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoggerMiddleware.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\BaseApp\\BaseApp\\Milldewares\\LoggerMiddleware.cs",
+              "RelativeDocumentMoniker": "BaseApp\\Milldewares\\LoggerMiddleware.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\BaseApp\\BaseApp\\Milldewares\\LoggerMiddleware.cs",
+              "RelativeToolTip": "BaseApp\\Milldewares\\LoggerMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T04:40:57.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\BaseApp\\BaseApp\\Program.cs",
+              "RelativeDocumentMoniker": "BaseApp\\Program.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\BaseApp\\BaseApp\\Program.cs",
+              "RelativeToolTip": "BaseApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T04:16:32.056Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

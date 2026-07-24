@@ -1,0 +1,13 @@
+
+ASP.NET MVC Web App + ASP.NET RESTful API + ASP.NET Razor Pages + ASP.NET Blazor App
+
+			   ASP.NET Core
+			   ASP.NET Core Runtime
+			   .NET Runtime(Core)
+
+
+
+Console App
+	- Web Host -> WebApplication
+		[Web Host Builder -> WebApplicationBuilder]
+	- 
