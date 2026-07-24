@@ -1,12 +1,105 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\PmsApp\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2773BC83-907D-4288-AE95-FA1878DA29C3}|PmsApp.ProductRESTAPI\\PmsApp.ProductRESTAPI.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-5\\pmsapp\\pmsapp.productrestapi\\pmsapp.productrestapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{2773BC83-907D-4288-AE95-FA1878DA29C3}|PmsApp.ProductRESTAPI\\PmsApp.ProductRESTAPI.csproj|solutionrelative:pmsapp.productrestapi\\pmsapp.productrestapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2773BC83-907D-4288-AE95-FA1878DA29C3}|PmsApp.ProductRESTAPI\\PmsApp.ProductRESTAPI.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-5\\pmsapp\\pmsapp.productrestapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2773BC83-907D-4288-AE95-FA1878DA29C3}|PmsApp.ProductRESTAPI\\PmsApp.ProductRESTAPI.csproj|solutionrelative:pmsapp.productrestapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2773BC83-907D-4288-AE95-FA1878DA29C3}|PmsApp.ProductRESTAPI\\PmsApp.ProductRESTAPI.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-5\\pmsapp\\pmsapp.productrestapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2773BC83-907D-4288-AE95-FA1878DA29C3}|PmsApp.ProductRESTAPI\\PmsApp.ProductRESTAPI.csproj|solutionrelative:pmsapp.productrestapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2773BC83-907D-4288-AE95-FA1878DA29C3}|PmsApp.ProductRESTAPI\\PmsApp.ProductRESTAPI.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-5\\pmsapp\\pmsapp.productrestapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2773BC83-907D-4288-AE95-FA1878DA29C3}|PmsApp.ProductRESTAPI\\PmsApp.ProductRESTAPI.csproj|solutionrelative:pmsapp.productrestapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38754FC3-08B0-4CBF-A247-D293C8C1A39F}|PmsApp.AuthServer\\PmsApp.AuthServer.csproj|e:\\trainings\\hitachi-.net-20thjuly2026\\codes\\day-5\\pmsapp\\pmsapp.authserver\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{38754FC3-08B0-4CBF-A247-D293C8C1A39F}|PmsApp.AuthServer\\PmsApp.AuthServer.csproj|solutionrelative:pmsapp.authserver\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PmsApp.ProductRESTAPI.http",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\PmsApp\\PmsApp.ProductRESTAPI\\PmsApp.ProductRESTAPI.http",
+              "RelativeDocumentMoniker": "PmsApp.ProductRESTAPI\\PmsApp.ProductRESTAPI.http",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\PmsApp\\PmsApp.ProductRESTAPI\\PmsApp.ProductRESTAPI.http",
+              "RelativeToolTip": "PmsApp.ProductRESTAPI\\PmsApp.ProductRESTAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowAQAAADxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-07-24T12:30:23.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\PmsApp\\PmsApp.ProductRESTAPI\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "PmsApp.ProductRESTAPI\\Controllers\\ProductController.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\PmsApp\\PmsApp.ProductRESTAPI\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "PmsApp.ProductRESTAPI\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAA0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T12:26:21.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\PmsApp\\PmsApp.ProductRESTAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "PmsApp.ProductRESTAPI\\appsettings.json",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\PmsApp\\PmsApp.ProductRESTAPI\\appsettings.json",
+              "RelativeToolTip": "PmsApp.ProductRESTAPI\\appsettings.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswA8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-24T12:21:51.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\PmsApp\\PmsApp.AuthServer\\appsettings.json",
+              "RelativeDocumentMoniker": "PmsApp.AuthServer\\appsettings.json",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\PmsApp\\PmsApp.AuthServer\\appsettings.json",
+              "RelativeToolTip": "PmsApp.AuthServer\\appsettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-24T12:21:43.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\PmsApp\\PmsApp.ProductRESTAPI\\Program.cs",
+              "RelativeDocumentMoniker": "PmsApp.ProductRESTAPI\\Program.cs",
+              "ToolTip": "E:\\trainings\\hitachi-.NET-20thjuly2026\\codes\\day-5\\PmsApp\\PmsApp.ProductRESTAPI\\Program.cs",
+              "RelativeToolTip": "PmsApp.ProductRESTAPI\\Program.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAgwDAAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T12:16:50.414Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

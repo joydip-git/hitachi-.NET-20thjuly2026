@@ -10,3 +10,15 @@ E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.DTOs\obj\Debug\
 E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.DTOs\obj\Debug\net8.0\refint\PmsApp.DTOs.dll
 E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.DTOs\obj\Debug\net8.0\PmsApp.DTOs.pdb
 E:\trainings\hitachi-.NET-20thjuly2026\codes\day-4\PmsApp\PmsApp.DTOs\obj\Debug\net8.0\ref\PmsApp.DTOs.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-5\PmsApp\PmsApp.DTOs\bin\Debug\net8.0\PmsApp.DTOs.deps.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-5\PmsApp\PmsApp.DTOs\bin\Debug\net8.0\PmsApp.DTOs.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-5\PmsApp\PmsApp.DTOs\bin\Debug\net8.0\PmsApp.DTOs.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-5\PmsApp\PmsApp.DTOs\obj\Debug\net8.0\PmsApp.DTOs.GeneratedMSBuildEditorConfig.editorconfig
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-5\PmsApp\PmsApp.DTOs\obj\Debug\net8.0\PmsApp.DTOs.AssemblyInfoInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-5\PmsApp\PmsApp.DTOs\obj\Debug\net8.0\PmsApp.DTOs.AssemblyInfo.cs
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-5\PmsApp\PmsApp.DTOs\obj\Debug\net8.0\PmsApp.DTOs.csproj.CoreCompileInputs.cache
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-5\PmsApp\PmsApp.DTOs\obj\Debug\net8.0\PmsApp.DTOs.sourcelink.json
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-5\PmsApp\PmsApp.DTOs\obj\Debug\net8.0\PmsApp.DTOs.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-5\PmsApp\PmsApp.DTOs\obj\Debug\net8.0\refint\PmsApp.DTOs.dll
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-5\PmsApp\PmsApp.DTOs\obj\Debug\net8.0\PmsApp.DTOs.pdb
+E:\trainings\hitachi-.NET-20thjuly2026\codes\day-5\PmsApp\PmsApp.DTOs\obj\Debug\net8.0\ref\PmsApp.DTOs.dll

@@ -1,0 +1,7 @@
+@PmsApp.ProductRESTAPI_HostAddress = http://localhost:5131
+
+GET {{PmsApp.ProductRESTAPI_HostAddress}}/api/product/all/1
+Accept: application/json
+Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiam95ZGlwQGdtYWlsLmNvbSIsImV4cCI6MTc4NDg5Nzk2MiwiaXNzIjoiaHR0cDovL2xvY2FsaG9zdDo1MDA1IiwiYXVkIjoiaHR0cDovL2xvY2FsaG9zdDo1MDA1In0.2yKE1Qxt8LLWX9oXKlBdm7-CG3eOfIli4ojhfPUkcug
+
+###

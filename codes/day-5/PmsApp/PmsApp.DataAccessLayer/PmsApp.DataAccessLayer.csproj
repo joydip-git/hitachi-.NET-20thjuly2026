@@ -7,8 +7,13 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="16.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\PmsApp.CoreInfastructure\PmsApp.CoreInfastructure.csproj" />
     <ProjectReference Include="..\PmsApp.DTOs\PmsApp.DTOs.csproj" />
+    <ProjectReference Include="..\PmsApp.Repository\PmsApp.Repository.csproj" />
   </ItemGroup>
 
 </Project>

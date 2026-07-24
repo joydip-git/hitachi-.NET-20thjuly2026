@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PmsApp.DataAccessLayer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0ee7b777190c33f1ca8ae4e3eb1adfc174cf3ff7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5c0434491caa4950bc81d73d05ae3c42b79b9a04")]
 [assembly: System.Reflection.AssemblyProductAttribute("PmsApp.DataAccessLayer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PmsApp.DataAccessLayer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

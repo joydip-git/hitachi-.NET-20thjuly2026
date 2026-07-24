@@ -1,6 +1,9 @@
 <Solution>
+  <Project Path="PmsApp.AuthServer/PmsApp.AuthServer.csproj" Id="38754fc3-08b0-4cbf-a247-d293c8c1a39f" />
   <Project Path="PmsApp.CoreInfastructure/PmsApp.CoreInfastructure.csproj" />
   <Project Path="PmsApp.DataAccessLayer/PmsApp.DataAccessLayer.csproj" />
   <Project Path="PmsApp.DTOs/PmsApp.DTOs.csproj" />
+  <Project Path="PmsApp.ProductRESTAPI/PmsApp.ProductRESTAPI.csproj" Id="2773bc83-907d-4288-ae95-fa1878da29c3" />
   <Project Path="PmsApp.Repository/PmsApp.Repository.csproj" />
+  <Project Path="PmsApp.Services/PmsApp.Services.csproj" Id="b36941e8-0e2d-4b4b-a818-f5190f98a060" />
 </Solution>

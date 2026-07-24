@@ -1,0 +1,6 @@
+@PmsApp.AuthServer_HostAddress = http://localhost:5005
+
+GET {{PmsApp.AuthServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
